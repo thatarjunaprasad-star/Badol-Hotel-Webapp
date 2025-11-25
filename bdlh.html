@@ -1,0 +1,65 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id = "document">Badol Hotel</title>
+</head>
+<body>
+    <img src="https://media.istockphoto.com/id/1449996606/photo/delicious-lots-of-bengali-home-made-food-in-a-mud-plate-with-flower-decoration-for-wedding.jpg?s=612x612&w=0&k=20&c=vJ1TtAgvD4MPavcH7lZq3NiHU_cC7Wg-fJYRnWLxho0=">
+    <div id = "greeting">Hello Everyone</div>
+    <div id = "container">Type:What Do You Want?</div>
+    <script>
+        import {genai}, {Task}, {Client},{Agent} from "Genai";
+        import * from "dotenv"; 
+
+       const menus = {
+    "appetizers": [
+        {"name": "Garlic Bread", "description": "Toasted artisan bread with fresh garlic butter.", "price": 5.99, "dietary": ["Vegetarian"]}},
+        {"name": "Calamari", "description": "Lightly fried squid with a spicy marinara dipping sauce.", "price": 12.50, "dietary": ["Seafood"]},
+    ],
+    "main_courses": [
+        {"name": "Spaghetti Carbonara", "description": "Classic Roman pasta with guanciale, egg yolk, and Pecorino Romano cheese.", "price": 18.99, "dietary": ["Contains Pork"]},
+        {"name": "Grilled Salmon", "description": "Atlantic salmon fillet served with roasted vegetables and lemon butter sauce.", "price": 24.95, "dietary": ["Gluten-Free", "Seafood"]},
+        {"name": "Vegan Lasagna", "description": "Layers of pasta, cashew ricotta, and slow-cooked vegetable ragu.", "price": 17.50, "dietary": ["Vegan", "Nut-Allergy Warning"]},
+    ],
+    "desserts": [
+        {"name": "Tiramisu", "description": "Coffee-soaked ladyfingers layered with mascarpone cream.", "price": 8.00, "dietary": ["Contains Dairy"]},
+        {"name": "Gelato", "description": "Daily selection of homemade Italian ice cream.", "price": 6.50, "dietary": ["Contains Dairy", "Gluten-Free options available"]},
+    ]
+};
+class AgentBadol{
+    constructor
+    (task,agent,client){
+     this.task= new GenAI();
+     this.agent = Agent();
+     this.client= Client();
+    this.menudatajson = JSON.stringify(menudata,null,2);
+    this.buildsystemprompt = this._buildsystemprompt();
+    }
+        
+       
+    }
+     task = Task(
+            role= UserActivation({role: "admin", content:adminInput});
+            model= "gpt4.0";
+            
+        );
+    
+    agent = Agent(
+        {role : "agent", content : AgentOutput(menus)}
+        
+    )
+    client = Client(
+        role= "client", content= ClientInput()
+    )
+    
+    try {error} {
+            console.error("LLM API Error:", error);
+            return "I apologize, but I'm having trouble connecting right now. Please try again in a moment.";
+        }
+
+    </script>
+    <button id = "Click">Click For The Order</button>
+</body>
+<footer>Thank You.</footer>
+</html>
